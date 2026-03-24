@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  "Inter", sans-serif;
+}
+body{
+    padding: 20px;
+}
+h3{
+    font-weight: 600;
+    margin: 15px 0;
+    color: tomato;
+    text-transform: uppercase;
+    letter-spacing:1px;
+}
+form{
+    width: 300px;
+}
+form .form-group{
+    display: flex;
+    align-items: center;
+}
+form .form-group input{
+    font-size: 16px;
+    padding: 5px 10px;
+    outline: none; 
+    border: none;
+    background-color: #f1f1f1;
+    border-radius: 2px;
+    margin: 10px 5px; 
+    min-width: 300px;
+}
+form .form-group label{
+    font-weight: 500;
+    text-transform: uppercase;
+    min-width: 80px;
+    
+
+}
+form button{
+    padding: 5px 20px;
+    display: flex;
+    gap: 5px;
+    font-size: 15px;
+    font-weight: 500;
+    color:  #fff;
+    border: none;
+    background-color: tomato;
+    letter-spacing: 1px;
+    margin: 15px 0;
+}
+table {
+    border: 1px solid teal;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+table thead tr {
+    background-color: teal;
+    color:#fff;
+
+}
+table thead tr th {
+    border-color: teal;
+    font-weight: 400;
+}
+table td,
+table th {
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+}
+table td button {
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 15px;
+    padding: 5px 8px;
+    margin: 0 auto;
+    display: block;
+    background-color: teal;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-delete {
+    background-color: red;
+}
+.btn-edit ion-icon,
+
+.btn-delete ico-icon{
+    pointer-events: none;
+}
+    
